@@ -1,0 +1,32 @@
+@baseUrl = http://localhost:3000
+@taskId = paste_task_id_here
+
+### Health Check
+GET {{baseUrl}}/
+
+### Create Task
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Buy groceries",
+  "description": "Milk and eggs",
+  "isCompleted": false
+}
+
+### Get All Tasks
+GET {{baseUrl}}/api/tasks
+
+### Get Task by ID
+GET {{baseUrl}}/api/tasks/{{taskId}}
+
+### Update Task
+PATCH {{baseUrl}}/api/tasks/{{taskId}}
+Content-Type: application/json
+
+{
+  "isCompleted": true
+}
+
+### Delete Task
+DELETE {{baseUrl}}/api/tasks/{{taskId}}
