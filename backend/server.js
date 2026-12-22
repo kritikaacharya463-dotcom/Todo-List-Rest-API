@@ -4,10 +4,9 @@ const cors = require("cors");
 
 dotenv.config();
 
-const connectDB = require("./src/config/db");
-const taskRoutes = require("./src/routes/taskRoutes");
-const { notFound, errorHandler } = require("./src/middleware/errorHandlers");
-
+const connectDB = require("./db");
+// or if still at root:
+// const connectDB = require("../src/config/db");
 const app = express();
 
 app.use(cors());
